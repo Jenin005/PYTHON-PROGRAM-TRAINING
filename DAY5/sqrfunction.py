@@ -1,0 +1,2 @@
+num = list(map(lambda x: int(x)*int(x),input("enter the digit")))
+print(num)
